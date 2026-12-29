@@ -47,3 +47,7 @@ Es wird nie endgültig gelöscht.
 - Die Suche erfasst den Junk-Ordner nicht. Nach einem Fehler zuerst mit `suche` den Zustand lesen.
 
 Ausgaben der Helfer enthalten private Mailinhalte und gehören nicht in dieses Repository.
+
+## Kurzbefehl
+
+In einer Claude-Sitzung mit diesem Repository: `/werbung` oder `/werbung Absender1, Absender2`.
