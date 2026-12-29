@@ -1,0 +1,11 @@
+# übersetzte Helfer
+/outlook
+/outlook-liste
+/outlook-andere
+/outlook-junk
+/outlook-papierkorb
+# private Ausgaben und Zugangsdaten
+*.txt
+*.png
+.env*
+.DS_Store
